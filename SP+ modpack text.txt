@@ -1,0 +1,53 @@
+Alex's Mob1.20.1
+Connected Glass 1.20.1
+Geophilic1.20.1
+Jest Enough Items(JEI1.20.1
+Jest Enough Profession 1.20.1
+Jest Enough Breeding
+Just Enough Resource
+Tectonic1.20.1
+Macaw's Bridges1.20.1
+Macaw's Fences and Walls1.20.1
+Macaw's Lights and Lamps1.20.1
+Macaw's doors 1.20.1
+Macaw's window 1.20.1
+Macaw's furniture 1.20.1
+Macaw's trapdoors 1.20.1
+Macaw's paths and Pavings 1.20.1
+Macaw's paintings 1.20.1
+Macaw's roofs 1.20.1
+Macaw's Stairs 1.20.1
+Mouse tweaks 1.20.1
+Nature's Compass 1.20.1
+Ok Zoomer1.20.1
+Particle rain1.20.1
+sky villages1.20.1
+Sophisticated Backpacks1.20.1
+Waystone1.20.1
+Drawers1.20.1
+Journey map1.20.1
+Eating Animation1.20.1
+Distant Horizons1.20.1
+Farmer's Delight 1.20.1
+Essential Mod 1.20.1
+Fresh Animations1.20.1
+Moog's structure Lib 1.20.1
+Optimisation:
+Embeddium
+Better FPS
+ImmediatelyFast
+Lithium
+ModernFix
+Dynamic FPS
+FerriteCore
+Thecnical:
+create
+add-on create
+mekanism
+Botania
+thermal
+History
+alex's cave
+aether
+BetterEnd
+Survival pack+ mod
